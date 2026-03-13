@@ -1,0 +1,448 @@
+[
+  {
+    "name": "DJI Mini 3 Drone",
+    "price": 700,
+    "color": "Gray",
+    "image_url": "https://images.unsplash.com/photo-1508614589041-895b88991e3e",
+    "category": "drone",
+    "rating": 4.7,
+    "description": "Compact drone with 4K camera and long battery life."
+  },
+  {
+    "name": "Anker PowerCore Power Bank",
+    "price": 60,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1609592424823-4d9a6e3f2b1e",
+    "category": "accessory",
+    "rating": 4.6,
+    "description": "High capacity portable power bank for charging devices."
+  },
+  {
+    "name": "Logitech C920 Webcam",
+    "price": 90,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04",
+    "category": "accessory",
+    "rating": 4.7,
+    "description": "Full HD webcam for streaming and video calls."
+  },
+  {
+    "name": "Razer DeathAdder Gaming Mouse",
+    "price": 80,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7",
+    "category": "gaming",
+    "rating": 4.8,
+    "description": "Ergonomic gaming mouse with high precision sensor."
+  },
+  {
+    "name": "Apple Magic Mouse",
+    "price": 100,
+    "color": "White",
+    "image_url": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7",
+    "category": "accessory",
+    "rating": 4.5,
+    "description": "Minimalist wireless mouse designed for Apple devices."
+  },
+  {
+    "name": "ASUS ROG Gaming Laptop",
+    "price": 1800,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1603302576837-37561b2e2302",
+    "category": "laptop",
+    "rating": 4.8,
+    "description": "High performance gaming laptop with powerful GPU."
+  },
+  {
+    "name": "Lenovo ThinkPad X1 Carbon",
+    "price": 1700,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+    "category": "laptop",
+    "rating": 4.7,
+    "description": "Business laptop known for durability and performance."
+  },
+  {
+    "name": "Samsung Curved Monitor",
+    "price": 500,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1587829741301-dc798b83add3",
+    "category": "monitor",
+    "rating": 4.6,
+    "description": "Curved monitor for immersive viewing experience."
+  },
+  {
+    "name": "LG UltraWide Monitor",
+    "price": 650,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1527443154391-507e9dc6c5cc",
+    "category": "monitor",
+    "rating": 4.7,
+    "description": "Ultra wide display perfect for productivity."
+  },
+  {
+    "name": "JBL Bluetooth Speaker",
+    "price": 150,
+    "color": "Blue",
+    "image_url": "https://images.unsplash.com/photo-1585386959984-a41552231658",
+    "category": "speaker",
+    "rating": 4.7,
+    "description": "Portable Bluetooth speaker with powerful sound."
+  },
+  {
+    "name": "Amazon Echo Dot",
+    "price": 80,
+    "color": "Black",
+    "image_url": "https://www.google.com/imgres?q=Amazon%20Echo%20Dot&imgurl=https%3A%2F%2Fi0.wp.com%2Fgetsmart.ng%2Fwp-content%2Fuploads%2F2021%2F08%2F2.png%3Ffit%3D404%252C400%26ssl%3D1&imgrefurl=https%3A%2F%2Fgetsmart.ng%2Fproduct%2Fecho-dot-4th-gen&docid=s6LfwMUbRk_uNM&tbnid=xOTlPUXz57OCmM&vet=12ahUKEwjdv96jo5WTAxWQZUEAHRRILfAQnPAOegQIGRAB..i&w=404&h=400&hcb=2&ved=2ahUKEwjdv96jo5WTAxWQZUEAHRRILfAQnPAOegQIGRAB",
+    "category": "smart-home",
+    "rating": 4.6,
+    "description": "Smart speaker with Alexa voice assistant."
+  },
+  {
+    "name": "Google Nest Mini",
+    "price": 70,
+    "color": "Gray",
+    "image_url": "https://images.unsplash.com/photo-1558089687-f282ffcbc126",
+    "category": "smart-home",
+    "rating": 4.5,
+    "description": "Compact smart speaker powered by Google Assistant."
+  },
+  {
+    "name": "Ring Video Doorbell",
+    "price": 200,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1558002038-1055907df827",
+    "category": "smart-home",
+    "rating": 4.6,
+    "description": "Smart doorbell with video monitoring."
+  },
+  {
+    "name": "Philips Hue Smart Bulb",
+    "price": 50,
+    "color": "White",
+    "image_url": "https://images.unsplash.com/photo-1558002038-1055907df827",
+    "category": "smart-home",
+    "rating": 4.7,
+    "description": "Smart LED bulb with customizable lighting."
+  },
+  {
+    "name": "Sandisk 1TB SSD",
+    "price": 180,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea",
+    "category": "storage",
+    "rating": 4.8,
+    "description": "Fast portable SSD storage drive."
+  },
+  {
+    "name": "Seagate External Hard Drive",
+    "price": 120,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9",
+    "category": "storage",
+    "rating": 4.6,
+    "description": "External hard drive for backups and storage."
+  },
+  {
+    "name": "Elgato Stream Deck",
+    "price": 160,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1593305841991-05c297ba4575",
+    "category": "streaming",
+    "rating": 4.8,
+    "description": "Programmable control deck for streamers."
+  },
+  {
+    "name": "Blue Yeti Microphone",
+    "price": 170,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1581091870627-3d4a5b6a8a6f",
+    "category": "audio",
+    "rating": 4.8,
+    "description": "Professional USB microphone for recording."
+  },
+  {
+    "name": "HyperX Gaming Headset",
+    "price": 120,
+    "color": "Red",
+    "image_url": "https://images.unsplash.com/photo-1599669454699-248893623440",
+    "category": "gaming",
+    "rating": 4.7,
+    "description": "Comfortable gaming headset with surround sound."
+  },
+  {
+    "name": "SteelSeries Gaming Keyboard",
+    "price": 200,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1595225476474-87563907a212",
+    "category": "gaming",
+    "rating": 4.7,
+    "description": "RGB mechanical keyboard designed for gamers."
+  },
+  {
+    "name": "DJI Osmo Mobile Gimbal",
+    "price": 150,
+    "color": "Gray",
+    "image_url": "https://images.unsplash.com/photo-1508896694512-1eade558679c",
+    "category": "camera",
+    "rating": 4.6,
+    "description": "Smartphone gimbal stabilizer for smooth video."
+  },
+  {
+    "name": "Insta360 Action Camera",
+    "price": 400,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f",
+    "category": "camera",
+    "rating": 4.7,
+    "description": "360 degree action camera for immersive videos."
+  },
+  {
+    "name": "Nvidia Shield TV",
+    "price": 220,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1593784991095-a205069470b6",
+    "category": "streaming",
+    "rating": 4.6,
+    "description": "Streaming device with powerful AI upscaling."
+  },
+  {
+    "name": "Roku Streaming Stick",
+    "price": 70,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1586899028174-e7098604235b",
+    "category": "streaming",
+    "rating": 4.5,
+    "description": "Compact streaming stick for smart TVs."
+  },
+  {
+    "name": "TP-Link WiFi Router",
+    "price": 130,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1545259741-2ea3ebf61fa3",
+    "category": "network",
+    "rating": 4.6,
+    "description": "High speed dual band WiFi router."
+  }
+]
+
+//another 
+
+[
+  {
+    "name": "iPhone 14 Pro",
+    "price": 1200,
+    "color": "Space Black",
+    "image_url": "https://images.unsplash.com/photo-1603899122634-f086ca5f5ddd",
+    "category": "smartphone",
+    "rating": 4.8,
+    "description": "Apple flagship smartphone with advanced camera and A16 chip."
+  },
+  {
+    "name": "Samsung Galaxy S23",
+    "price": 1100,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf",
+    "category": "smartphone",
+    "rating": 4.7,
+    "description": "Premium Android smartphone with powerful processor."
+  },
+  {
+    "name": "Google Pixel 8",
+    "price": 999,
+    "color": "Snow",
+    "image_url": "https://images.unsplash.com/photo-1598327105666-5b89351aff97",
+    "category": "smartphone",
+    "rating": 4.6,
+    "description": "Smartphone with AI powered camera and clean Android."
+  },
+  {
+    "name": "MacBook Air M2",
+    "price": 1400,
+    "color": "Silver",
+    "image_url": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+    "category": "laptop",
+    "rating": 4.9,
+    "description": "Ultra thin Apple laptop with M2 chip."
+  },
+  {
+    "name": "Dell XPS 13",
+    "price": 1300,
+    "color": "Silver",
+    "image_url": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+    "category": "laptop",
+    "rating": 4.7,
+    "description": "Premium Windows laptop with infinity edge display."
+  },
+  {
+    "name": "HP Spectre x360",
+    "price": 1250,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1519125323398-675f0ddb6308",
+    "category": "laptop",
+    "rating": 4.6,
+    "description": "Convertible laptop with touchscreen."
+  },
+  {
+    "name": "Sony WH-1000XM5",
+    "price": 400,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1580894894513-541e068a3e2b",
+    "category": "headphones",
+    "rating": 4.8,
+    "description": "Industry leading noise cancelling headphones."
+  },
+  {
+    "name": "Apple AirPods Pro",
+    "price": 250,
+    "color": "White",
+    "image_url": "https://images.unsplash.com/photo-1585386959984-a41552231658",
+    "category": "earbuds",
+    "rating": 4.7,
+    "description": "Wireless earbuds with active noise cancellation."
+  },
+  {
+    "name": "Bose QuietComfort Earbuds",
+    "price": 300,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1606220838315-056192d5e927",
+    "category": "earbuds",
+    "rating": 4.6,
+    "description": "High quality noise cancelling earbuds."
+  },
+  {
+    "name": "Apple Watch Series 9",
+    "price": 450,
+    "color": "Midnight",
+    "image_url": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b",
+    "category": "smartwatch",
+    "rating": 4.7,
+    "description": "Smartwatch with fitness tracking and notifications."
+  },
+  {
+    "name": "Samsung Galaxy Watch 6",
+    "price": 399,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1579586337278-3f436f25d4d6",
+    "category": "smartwatch",
+    "rating": 4.6,
+    "description": "Android smartwatch with health monitoring."
+  },
+  {
+    "name": "Fitbit Charge 6",
+    "price": 180,
+    "color": "Blue",
+    "image_url": "https://images.unsplash.com/photo-1557935728-e6d1eaabe558",
+    "category": "smartwatch",
+    "rating": 4.5,
+    "description": "Fitness tracker with heart rate monitoring."
+  },
+  {
+    "name": "iPad Pro",
+    "price": 1300,
+    "color": "Space Gray",
+    "image_url": "https://images.unsplash.com/photo-1542751371-adc38448a05e",
+    "category": "tablet",
+    "rating": 4.8,
+    "description": "Powerful tablet with stunning display."
+  },
+  {
+    "name": "Samsung Galaxy Tab S9",
+    "price": 900,
+    "color": "Gray",
+    "image_url": "https://images.unsplash.com/photo-1589739900243-4b52cd9dd0c9",
+    "category": "tablet",
+    "rating": 4.6,
+    "description": "Premium Android tablet for productivity."
+  },
+  {
+    "name": "Amazon Fire HD 10",
+    "price": 200,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1580910051074-3eb694886505",
+    "category": "tablet",
+    "rating": 4.4,
+    "description": "Affordable tablet for entertainment."
+  },
+  {
+    "name": "PlayStation 5",
+    "price": 600,
+    "color": "White",
+    "image_url": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db",
+    "category": "gaming",
+    "rating": 4.9,
+    "description": "Next generation gaming console."
+  },
+  {
+    "name": "Xbox Series X",
+    "price": 550,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1621259182978-fbf93132d53d",
+    "category": "gaming",
+    "rating": 4.8,
+    "description": "Powerful console for immersive gaming."
+  },
+  {
+    "name": "Nintendo Switch OLED",
+    "price": 350,
+    "color": "White",
+    "image_url": "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e",
+    "category": "gaming",
+    "rating": 4.7,
+    "description": "Hybrid handheld gaming console."
+  },
+  {
+    "name": "Logitech MX Master 3S",
+    "price": 120,
+    "color": "Graphite",
+    "image_url": "https://images.unsplash.com/photo-1613141411244-0e4ac259d217",
+    "category": "accessory",
+    "rating": 4.9,
+    "description": "Advanced wireless productivity mouse."
+  },
+  {
+    "name": "Apple Magic Keyboard",
+    "price": 150,
+    "color": "White",
+    "image_url": "https://images.unsplash.com/photo-1587829741301-dc798b83add3",
+    "category": "accessory",
+    "rating": 4.6,
+    "description": "Minimalist wireless keyboard."
+  },
+  {
+    "name": "Razer BlackWidow V4",
+    "price": 180,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1595225476474-87563907a212",
+    "category": "gaming",
+    "rating": 4.7,
+    "description": "Mechanical RGB gaming keyboard."
+  },
+  {
+    "name": "Canon EOS R6",
+    "price": 2500,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32",
+    "category": "camera",
+    "rating": 4.8,
+    "description": "Professional mirrorless camera."
+  },
+  {
+    "name": "Sony Alpha A7 IV",
+    "price": 2600,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c",
+    "category": "camera",
+    "rating": 4.9,
+    "description": "High performance mirrorless camera."
+  },
+  {
+    "name": "GoPro Hero 12",
+    "price": 450,
+    "color": "Black",
+    "image_url": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f",
+    "category": "camera",
+    "rating": 4.7,
+    "description": "Action camera for adventure recording."
+  }
+]

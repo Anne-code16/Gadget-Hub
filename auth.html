@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GadgetHub | Account Access</title>
+  <meta name="description" content="Login or create a GadgetHub account." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="auth.css" />
+</head>
+<body>
+  <main class="auth-shell">
+    <section class="auth-card">
+      <a class="back-link" href="index.html">Back to Store</a>
+      <h1>GadgetHub Access</h1>
+      <p class="subtitle">Sign in to manage your cart, preferences, and technical watchlist.</p>
+
+      <div class="auth-switch" role="tablist" aria-label="Auth mode">
+        <button id="loginTab" class="tab active" type="button" role="tab" aria-selected="true">Login</button>
+        <button id="signupTab" class="tab" type="button" role="tab" aria-selected="false">Sign Up</button>
+      </div>
+
+      <form id="loginForm" class="auth-form" novalidate>
+        <label for="loginEmail">Email</label>
+        <input id="loginEmail" name="email" type="email" placeholder="you@example.com" required />
+
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" name="password" type="password" placeholder="Enter your password" minlength="6" required />
+
+        <div class="verify-row">
+          <button id="sendLoginCodeBtn" class="verify-btn" type="button">Send Email Code</button>
+          <input id="loginCode" name="loginCode" type="text" inputmode="numeric" maxlength="6" placeholder="6-digit code" required />
+        </div>
+
+        <button class="submit-btn" type="submit">Login</button>
+      </form>
+
+      <form id="signupForm" class="auth-form hidden" novalidate>
+        <label for="signupName">Full Name</label>
+        <input id="signupName" name="name" type="text" placeholder="Azubuike Princewill" required />
+
+        <label for="signupEmail">Email</label>
+        <input id="signupEmail" name="email" type="email" placeholder="you@example.com" required />
+
+        <label for="signupPassword">Password</label>
+        <input id="signupPassword" name="password" type="password" placeholder="Create a strong password" minlength="6" required />
+
+        <div class="verify-row">
+          <button id="sendSignupCodeBtn" class="verify-btn" type="button">Verify Email</button>
+          <input id="signupCode" name="signupCode" type="text" inputmode="numeric" maxlength="6" placeholder="6-digit code" required />
+        </div>
+
+        <button class="submit-btn" type="submit">Create Account</button>
+      </form>
+
+      <p id="authMessage" class="message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>

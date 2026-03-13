@@ -1,0 +1,61 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GadgetHub | Secure Payment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="home-fixed-btn" href="index.html">Home</a>
+
+  <main class="payment-page">
+    <section class="container-wide payment-layout">
+      <aside class="order-summary" aria-labelledby="orderSummaryTitle">
+        <h2 id="orderSummaryTitle">Order Summary</h2>
+        <p id="paymentCartMeta" class="cart-meta">0 item(s)</p>
+        <ul id="paymentCartItems" class="order-list"></ul>
+        <div class="cart-summary">
+          <p>Total Due</p>
+          <strong id="paymentTotal">$0.00</strong>
+        </div>
+      </aside>
+
+      <section class="payment-standalone" aria-labelledby="paymentTitle">
+        <h1 id="paymentTitle">Secure Payment</h1>
+        <p class="payment-note">Enter your card and billing details to complete checkout.</p>
+
+        <form id="paymentForm" class="payment-form" novalidate>
+          <label for="payName">Full Name</label>
+          <input id="payName" name="name" type="text" required autocomplete="name" />
+
+          <label for="payEmail">Email</label>
+          <input id="payEmail" name="email" type="email" required autocomplete="email" />
+
+          <label for="payCard">Card Number</label>
+          <input id="payCard" name="card" type="text" inputmode="numeric" maxlength="19" placeholder="1234 5678 9012 3456" required />
+
+          <div class="payment-row">
+            <div>
+              <label for="payExpiry">Expiry (MM/YY)</label>
+              <input id="payExpiry" name="expiry" type="text" inputmode="numeric" maxlength="5" placeholder="MM/YY" required />
+            </div>
+            <div>
+              <label for="payCvv">CVV</label>
+              <input id="payCvv" name="cvv" type="password" inputmode="numeric" maxlength="4" placeholder="123" required />
+            </div>
+          </div>
+
+          <button class="pay-btn" id="payBtn" type="submit">Pay Now</button>
+          <p id="paymentFeedback" class="payment-feedback" aria-live="polite"></p>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <script src="payment.js"></script>
+</body>
+</html>
